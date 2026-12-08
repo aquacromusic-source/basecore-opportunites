@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-07T17:57:14.373792Z",
- "count": 48,
+ "maj": "2026-12-08T05:57:45.111937Z",
+ "count": 49,
  "opportunites": [
   {
    "id": "OPE-2611-A",
@@ -393,7 +393,17 @@
    "payload": "eyJyZWYiOiAiMjYtMTExMzIwIiwgImFjaGV0ZXVyIjogIk9QQ08gTU9CSUxJVEVTIiwgIm9iamV0IjogIlByZXN0YXRpb25zIGRlIGdyYXBoaXNtZSBzdXIgdG91cyBzdXBwb3J0cyBkZSBjb21tdW5pY2F0aW9uIHBvdXIgbGVzIGJlc29pbnMgZCdPUENPIE1vYmlsaXTDqXMiLCAiZGF0ZWxpbWl0ZSI6ICIyMDI2LTEyLTE2IiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiTG90IG7CsDEgOiBDb25jZXB0aW9uIGdyYXBoaXF1ZSBkZSBkb2N1bWVudHMiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfSwgeyJsb3QiOiAyLCAiZGVzaWduYXRpb24iOiAiTG90IG7CsDIgOiBEw6ljbGluYWlzb24gZ3JhcGhpcXVlIGV0IG1pc2Ugw6Agam91ciBkZSBkb2N1bWVudHMgZXhpc3RhbnRzIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMywgImRlc2lnbmF0aW9uIjogIkxvdCBuwrAzIDogQ29uY2VwdGlvbiBldCByw6lhbGlzYXRpb24gZGUgdmlkw6lvcyBlbiBtb3Rpb24gZGVzaWduIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogNCwgImRlc2lnbmF0aW9uIjogIkxvdCBuwrA0IDogQ29uY2VwdGlvbiBldCByw6lhbGlzYXRpb24gZCd1biBSYXBwb3J0IGQnQWN0aXZpdMOpIGVuIFdlYnB1YmxpY2F0aW9uIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
   },
   {
-   "id": "OPE-2611-N",
+   "id": "OPE-2612-N",
+   "label": "Consultation - objets & textiles personnalises",
+   "categorie": "Objets & textiles",
+   "region": "France",
+   "echeance": "2026-12-16",
+   "nb_lots": 7,
+   "source_lots": "detail",
+   "payload": "eyJyZWYiOiAiMjYtMTE3OTY4IiwgImFjaGV0ZXVyIjogIk1BSVJJRSBERSBTVCBPVUVOIEwmIzAzOTtBVU3DlE5FIiwgIm9iamV0IjogIjI2RkYxNCBWw6p0ZW1lbnQgZXQgw6lxdWlwZW1lbnQgZGUgdHJhdmFpbCBwb3VyIGxlcyBhZ2VudHMgbXVuaWNpcGF1eCwgbGEgcG9saWNlIG11bmljaXBhbGUgZXQgbGVzIEFTVlAiLCAiZGF0ZWxpbWl0ZSI6ICIyMDI2LTEyLTE2IiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiVsOqdGVtZW50IGRlIHRyYXZhaWwgYWdlbnRzIG11bmljaXBhdXgiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfSwgeyJsb3QiOiAyLCAiZGVzaWduYXRpb24iOiAiQ2hhdXNzdXJlcyBkZSB0cmF2YWlsIGFnZW50cyBtdW5pY2lwYXV4IiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMywgImRlc2lnbmF0aW9uIjogIkRpdmVycyDDqXF1aXBlbWVudHMgZGUgdHJhdmFpbCAoRVBJKSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDQsICJkZXNpZ25hdGlvbiI6ICJWw6p0ZW1lbnQgZGUgbGEgcG9saWNlIG11bmljaXBhbGUsIEFTVlAsIENTVSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDUsICJkZXNpZ25hdGlvbiI6ICJWw6p0ZW1lbnQgZGUgbW90byBwb2xpY2UgbXVuY2lwYWxlIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogNiwgImRlc2lnbmF0aW9uIjogIkVxdWlwZW1lbnQgcG9saWNlIG11bmljaXBhbGUiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfSwgeyJsb3QiOiA3LCAiZGVzaWduYXRpb24iOiAiTXVuaXRpb25zIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
+  },
+  {
+   "id": "OPE-2611-O",
    "label": "Consultation - supports de communication",
    "categorie": "Communication",
    "region": "France",
@@ -403,7 +413,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExMTM1IiwgImFjaGV0ZXVyIjogIlRoaW9udmlsbGUgRmVuc2NoIEFnZ2xvbcOpcmF0aW9uIiwgIm9iamV0IjogIlRyYXZhdXggZCdpbXByZXNzaW9uIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0xNyIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIkludml0YXRpb25zIC0gZmx5ZXJzIC0gZMOpcGxpYW50cyAtIGJyb2NodXJlcyIsICJmb3JtYXQiOiAiQTUiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDE2LCAicXVhbnRpdGUiOiAxMDAwfSwgeyJsb3QiOiAyLCAiZGVzaWduYXRpb24iOiAiU3VwcG9ydHMgc3DDqWNpYXV4IiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMywgImRlc2lnbmF0aW9uIjogIkNhdGFsb2d1ZXMiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxNiwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogNCwgImRlc2lnbmF0aW9uIjogIk1hZ2F6aW5lcyBkZSBsJ0FnZ2xvIC0gTWFnYXppbmVzICNUaGlvbnZpbGxlIC0gSm91cm5hbCBkZSBZdXR6IiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMTYsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDUsICJkZXNpZ25hdGlvbiI6ICJFbnZlbG9wcGVzIiwgImZvcm1hdCI6ICJETCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
   },
   {
-   "id": "OPE-2611-O",
+   "id": "OPE-2611-P",
    "label": "Consultation - objets & textiles personnalises",
    "categorie": "Objets & textiles",
    "region": "France",
@@ -413,7 +423,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExNjI0IiwgImFjaGV0ZXVyIjogIlJPQU5OQUlTIEFHR0xPTUVSQVRJT04iLCAib2JqZXQiOiAiUFJFU1RBVElPTlMgQVNTT0NJRUVTIEEgTEEgQ09MTEVDVEUgREVTIFRFWFRJTEVTIFNVUiBMRSBURVJSSVRPSVJFIERFIFJPQU5OQUlTIEFHR0xPTUVSQVRJT04iLCAiZGF0ZWxpbWl0ZSI6ICIyMDI2LTEyLTE3IiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiRm91cm5pdHVyZSwgZMOpY2hhcmdlbWVudCwgbWlzZSBlbiBwbGFjZSBldCBkw6ljb25kaXRpb25uZW1lbnQgZGUgYm9ybmVzIHRleHRpbGVzIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMiwgImRlc2lnbmF0aW9uIjogIkNvbGxlY3RlLCB0cmFuc3BvcnQsIGVudHJldGllbiBldCBzdWl2aSBkZXMgYm9ybmVzIGRlIGNvbGxlY3RlIGRlcyBUZXh0aWxlcywgTGluZ2UgZGUgbWFpcyIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9XX0"
   },
   {
-   "id": "OPE-2611-P",
+   "id": "OPE-2611-Q",
    "label": "Consultation - supports de communication",
    "categorie": "Communication",
    "region": "France",
@@ -423,7 +433,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExMTI4IiwgImFjaGV0ZXVyIjogIk1haXJpZSBkZSBTdXJlc25lcyIsICJvYmpldCI6ICJQcmVzdGF0aW9ucyBkZSBzZXJ2aWNlcyBk4oCZaW1wcmltZXJpZSBwb3VyIGxhIFZpbGxlIGRlIFN1cmVzbmVzIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0xNyIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIlByZXN0YXRpb25zIGRlIHNlcnZpY2VzIGTigJlpbXByaW1lcmllIHBvdXIgbGEgVmlsbGUgZGUgU3VyZXNuZXMiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
   },
   {
-   "id": "OPE-2611-Q",
+   "id": "OPE-2611-R",
    "label": "Consultation - signaletique & affichage",
    "categorie": "Signaletique",
    "region": "France",
@@ -433,7 +443,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTE1NTkxIiwgImFjaGV0ZXVyIjogIlNQTCBNQVJUSU5JUVVFIEFNRU5BR0VNRU5UIEVUIEVRVUlQRU1FTlQiLCAib2JqZXQiOiAiTWlzc2lvbiBkJ2Fzc2lzdGFuY2UgdGVjaG5pcXVlIMOgIGxhIG1hw650cmlzZSBkJ29ldXZyZSAoQkVUIHBsdXJpZGlzY2lwbGluYWlyZSkgLSBDb25zdHJ1Y3Rpb24gZGUgbCfDqXRhYmxpc3NlbWVudCBkJ2Vuc2VpZ25lbWVudCBkZSB0cmFuc2l0IGRlIGwnRXJtaXRhZ2UgLSBGb3J0LWRlLUZyYW5jZSIsICJkYXRlbGltaXRlIjogIjIwMjYtMTItMTciLCAibG90cyI6IFt7ImxvdCI6IDEsICJkZXNpZ25hdGlvbiI6ICJNaXNzaW9uIGQnYXNzaXN0YW5jZSB0ZWNobmlxdWUgw6AgbGEgbWHDrnRyaXNlIGQnb2V1dnJlIChCRVQgcGx1cmlkaXNjaXBsaW5haXJlKSAtIENvbnN0cnVjdCIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9XX0"
   },
   {
-   "id": "OPE-2611-R",
+   "id": "OPE-2611-S",
    "label": "Consultation - supports de communication",
    "categorie": "Communication",
    "region": "France",
@@ -443,7 +453,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExNDI4IiwgImFjaGV0ZXVyIjogIkNBIEV0YW1wb2lzIFN1ZCBFc3Nvbm5lIiwgIm9iamV0IjogIlByZXN0YXRpb25zIGQnaW1wcmVzc2lvbiBwb3VyIGxlcyBiZXNvaW5zIGRlIGxhIENvbW11bmF1dMOpIGQnQWdnbG9tw6lyYXRpb24gZGUgbCdFdGFtcG9pcyBTdWQgRXNzb25uZSAoQ0FFU0UpIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0xOCIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIlByZXN0YXRpb24gZCdpbXByZXNzaW9uIHBvdXIgbGVzIGJlc29pbnMgZGUgbGEgQ0FFU0UiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
   },
   {
-   "id": "OPE-2611-S",
+   "id": "OPE-2611-T",
    "label": "Consultation - supports de communication",
    "categorie": "Communication",
    "region": "France",
@@ -453,7 +463,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExNjU5IiwgImFjaGV0ZXVyIjogIkNvbW11bmUgZGUgTHVjw6kgKDI4KSIsICJvYmpldCI6ICJJbXByZXNzaW9uIGRlcyBzdXBwb3J0cyBkZSBjb21tdW5pY2F0aW9uIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0xOCIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIkltcHJlc3Npb24gZGVzIHN1cHBvcnRzIGRlIGNvbW11bmljYXRpb24iLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
   },
   {
-   "id": "OPE-2611-T",
+   "id": "OPE-2611-U",
    "label": "Consultation - supports de communication",
    "categorie": "Communication",
    "region": "France",
@@ -463,7 +473,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTE0NjgzIiwgImFjaGV0ZXVyIjogIk1haXJpZSBkZSBNYXJpZ25hbmUiLCAib2JqZXQiOiAiSW1wcmVzc2lvbiBldCBsaXZyYWlzb24gZHUgam91cm5hbCBtdW5pY2lwYWwiLCAiZGF0ZWxpbWl0ZSI6ICIyMDI2LTEyLTE4IiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiSW1wcmVzc2lvbiBldCBsaXZyYWlzb24gZHUgam91cm5hbCBtdW5pY2lwYWwiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
   },
   {
-   "id": "OPE-2611-U",
+   "id": "OPE-2611-V",
    "label": "Consultation - signaletique & affichage",
    "categorie": "Signaletique",
    "region": "France",
@@ -473,7 +483,7 @@
    "payload": "eyJyZWYiOiAiMjYtMTExMzI1IiwgImFjaGV0ZXVyIjogIlNHLVNBQU0tTWlzc2lvbiBkZXMgYWNoYXRzIiwgIm9iamV0IjogIlJvdXRhZ2UgZGUgZG9jdW1lbnRzIGV0IGRlIHN1cHBvcnRzIGFzc29jacOpcyBwb3VyIGxlcyBzZXJ2aWNlcyBjZW50cmF1eCBkZXMgbWluaXN0w6hyZXMgZGUgbOKAmcOJZHVjYXRpb24gbmF0aW9uYWxlLCBkZSBs4oCZRW5zZWlnbmVtZW50IHN1cMOpcmlldXIsIGRlIGxhIFJlY2hlcmNoZSBldCBkZSBs4oCZRXNwYWNlLCBldCBkZXMgU3BvcnRzIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0xOCIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIlJvdXRhZ2UgZGUgZG9jdW1lbnRzIGV0IGRlIHN1cHBvcnRzIGFzc29jacOpcyBwb3VyIGxlcyBzZXJ2aWNlcyBjZW50cmF1eCBkZXMgbWluaXN0w6hyZXMgZGUgIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
   },
   {
-   "id": "OPE-2611-V",
+   "id": "OPE-2611-W",
    "label": "Consultation - edition periodique",
    "categorie": "Edition",
    "region": "France",
