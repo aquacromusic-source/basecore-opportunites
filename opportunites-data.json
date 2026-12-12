@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-12T04:50:50.318745Z",
- "count": 53,
+ "maj": "2026-12-12T21:19:21.673119Z",
+ "count": 52,
  "opportunites": [
   {
    "id": "OPE-2611-A",
@@ -521,16 +521,6 @@
    "nb_lots": 1,
    "source_lots": "generique",
    "payload": "eyJyZWYiOiAiMjYtMTEzODI4IiwgImFjaGV0ZXVyIjogIkTDqXBhcnRlbWVudCBkdSBWYWwtZGUtTWFybmUiLCAib2JqZXQiOiAiTGEgcHLDqXNlbnRlIGNvbnN1bHRhdGlvbiBhIHBvdXIgb2JqZXQgbGEgZm91cm5pdHVyZSBkZSByZXZ1ZXMgcMOpcmlvZGlxdWVzIGfDqW7DqXJhbGlzdGVzIGV0IHNww6ljaWFsaXPDqWVzLCBhdSBmb3JtYXQgcGFwaWVyIG91IG51bcOpcmlxdWUsIGRlc3RpbsOpZXMgYXV4IHNlcnZpY2VzIGTDqXBhcnRlbWVudGF1eCwgw6AgbCdleGNsdXNpb24gZGVzIHJldnVlLi4uIiwgImRhdGVsaW1pdGUiOiAiMjAyNi0xMi0yOCIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIkxhIHByw6lzZW50ZSBjb25zdWx0YXRpb24gYSBwb3VyIG9iamV0IGxhIGZvdXJuaXR1cmUgZGUgcmV2dWVzIHDDqXJpb2RpcXVlcyBnw6luw6lyYWxpc3RlcyBldCAiLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
-  },
-  {
-   "id": "OPE-2611-A",
-   "label": "Consultation - supports de communication",
-   "categorie": "Communication",
-   "region": "France",
-   "echeance": "2026-12-30",
-   "nb_lots": 3,
-   "source_lots": "detail",
-   "payload": "eyJyZWYiOiAiMjYtMTEzOTY2IiwgImFjaGV0ZXVyIjogIkVQVCBCT1VDTEUgTk9SRCBERSBTRUlORSIsICJvYmpldCI6ICJJbXByZXNzaW9uLCBkaXN0cmlidXRpb24gZGUgc3VwcG9ydHMgZGUgY29tbXVuaWNhdGlvbiBldCBwb3NlIGQnYWZmaWNoZXMgcG91ciBsJ8OpdGFibGlzc2VtZW50IHB1YmxpYyB0ZXJyaXRvcmlhbCBCb3VjbGUgTm9yZCBkZSBTZWluZSIsICJkYXRlbGltaXRlIjogIjIwMjYtMTItMzAiLCAibG90cyI6IFt7ImxvdCI6IDEsICJkZXNpZ25hdGlvbiI6ICJMb3QgMSAtIEltcHJlc3Npb25zIGVuIHBldGl0ZXMgcXVhbnRpdMOpcyAobWFyY2jDqSByw6lzZXJ2w6kgYXV4IG9ww6lyYXRldXJzIHF1aSBlbXBsb2llbnQgZGVzICIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDIsICJkZXNpZ25hdGlvbiI6ICJMb3QgMiAtIEltcHJlc3Npb25zIGVuIGdyYW5kZXMgcXVhbnRpdMOpcyIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDMsICJkZXNpZ25hdGlvbiI6ICJMb3QgMyAtIFByZXN0YXRpb25zIGRlIGRpc3RyaWJ1dGlvbiBkZSBkb2N1bWVudHMgZXQgcG9zZSBkJ2FmZmljaGVzIiwgImZvcm1hdCI6ICJBMiIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
   }
  ]
 }
