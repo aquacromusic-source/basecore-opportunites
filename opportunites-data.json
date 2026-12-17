@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-16T20:37:32.659236Z",
- "count": 54,
+ "maj": "2026-12-17T03:59:00.024366Z",
+ "count": 53,
  "opportunites": [
   {
    "id": "OPE-2611-A",
@@ -531,16 +531,6 @@
    "nb_lots": 3,
    "source_lots": "detail",
    "payload": "eyJyZWYiOiAiMjYtMTE3MzkyIiwgImFjaGV0ZXVyIjogIkNVIEdyYW5kIFBhcmlzIFNlaW5lICYgT2lzZSIsICJvYmpldCI6ICJSw6lhbGlzYXRpb24sIGltcHJlc3Npb24gZXQgZGlzdHJpYnV0aW9uIGR1IG1hZ2F6aW5lIGRlIGxhIENvbW11bmF1dMOpIHVyYmFpbmUgR3JhbmQgUGFyaXMgU2VpbmUgZXQgT2lzZSAoR1BTRU8pIiwgImRhdGVsaW1pdGUiOiAiMjAyNy0wMS0wNiIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIlLDqWFsaXNhdGlvbiBkdSBtYWdhemluZSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDE2LCAicXVhbnRpdGUiOiAxMDAwfSwgeyJsb3QiOiAyLCAiZGVzaWduYXRpb24iOiAiU2VydmljZXMgZCdpbXByZXNzaW9uIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMywgImRlc2lnbmF0aW9uIjogIkRpc3RyaWJ1dGlvbiBlbiBib2l0ZSBhdXggbGV0dHJlcyBhY2Nlc3NpYmxlcyIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9XX0"
-  },
-  {
-   "id": "OPE-2611-B",
-   "label": "Consultation - supports de communication",
-   "categorie": "Communication",
-   "region": "France",
-   "echeance": "2027-01-06",
-   "nb_lots": 2,
-   "source_lots": "detail",
-   "payload": "eyJyZWYiOiAiMjYtMTEyMDk5IiwgImFjaGV0ZXVyIjogIk1vbnRwZWxsaWVyIE3DqWRpdGVycmFuw6llIE3DqXRyb3BvbGUiLCAib2JqZXQiOiAiRzZEMDAyN05EIExvY2F0aW9uIG1hdMOpcmllbCBkZSBzeXN0w6htZSBkJ2ltcHJlc3Npb25zLCBkZSBjb25zb21tYWJsZXMgZXQgZGVzIHByZXN0YXRpb25zIGFzc29jacOpZXMiLCAiZGF0ZWxpbWl0ZSI6ICIyMDI3LTAxLTA2IiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiRm91cm5pdHVyZSBldCBtYWludGVuYW5jZSBkZSBzb2x1dGlvbnMgZCdpbXByZXNzaW9ucyBkZSBidXJlYXV0aXF1ZSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9LCB7ImxvdCI6IDIsICJkZXNpZ25hdGlvbiI6ICJGb3Vybml0dXJlIGV0IG1haW50ZW5hbmNlIGRlIHNvbHV0aW9ucyBkJ2ltcHJlc3Npb25zIGdyYW5kcyBmb3JtYXRzIiwgImZvcm1hdCI6ICJBNCIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH1dfQ"
   }
  ]
 }
