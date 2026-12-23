@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-22T22:38:45.486245Z",
- "count": 62,
+ "maj": "2026-12-23T04:08:49.923301Z",
+ "count": 63,
  "opportunites": [
   {
    "id": "OPE-2611-A",
@@ -613,7 +613,17 @@
    "payload": "eyJyZWYiOiAiMjYtMTIzMTUzIiwgImFjaGV0ZXVyIjogIk1haXJpZSBkZSBZdXR6IiwgIm9iamV0IjogIkZvdXJuaXR1cmUgZGUgY2FyYnVyYW50cyBldCBzZXJ2aWNlcyBhc3NvY2nDqXMgcGFyIGNhcnRlcyBhY2Nyw6lkaXRpdmVzIG11bHRpIGVuc2VpZ25lcyBlbiBzdGF0aW9uLXNlcnZpY2UiLCAiZGF0ZWxpbWl0ZSI6ICIyMDI3LTAxLTExIiwgImxvdHMiOiBbeyJsb3QiOiAxLCAiZGVzaWduYXRpb24iOiAiRm91cm5pdHVyZSBkZSBjYXJidXJhbnRzIGV0IHNlcnZpY2VzIGFzc29jacOpcyBwYXIgY2FydGVzIGFjY3LDqWRpdGl2ZXMgbXVsdGkgZW5zZWlnbmVzIGVuIHMiLCAiZm9ybWF0IjogIjEweDE1IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
   },
   {
-   "id": "OPE-2611-J",
+   "id": "OPE-2612-J",
+   "label": "Consultation - supports de communication",
+   "categorie": "Communication",
+   "region": "France",
+   "echeance": "2027-01-11",
+   "nb_lots": 2,
+   "source_lots": "detail",
+   "payload": "eyJyZWYiOiAiMjYtMTIzODM1IiwgImFjaGV0ZXVyIjogIk1FVFJPUE9MRSBUT1VMT04gUFJPVkVOQ0UgTUVESVRFUlJBTkVFIiwgIm9iamV0IjogIjI2U0VSVjA5IC0gQWNjb3JkLWNhZHJlIMOgIGJvbnMgZGUgY29tbWFuZGUgZGUgcHJlc3RhdGlvbnMgZGUgdHJhdmF1eCBkJ2ltcHJlc3Npb24gZGUgcHJvZHVpdHMgZGUgY29tbXVuaWNhdGlvbiIsICJkYXRlbGltaXRlIjogIjIwMjctMDEtMTEiLCAibG90cyI6IFt7ImxvdCI6IDEsICJkZXNpZ25hdGlvbiI6ICJEw6lwbGlhbnRzLCBmbHllcnMsIHBsYW5zIiwgImZvcm1hdCI6ICJBNSIsICJncmFtbWFnZSI6IDEzNSwgInBhZ2VzIjogMSwgInF1YW50aXRlIjogMTAwMH0sIHsibG90IjogMiwgImRlc2lnbmF0aW9uIjogIlJlcHJvZ3JhcGhpZSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9XX0"
+  },
+  {
+   "id": "OPE-2611-K",
    "label": "Consultation - objets & textiles personnalises",
    "categorie": "Objets & textiles",
    "region": "France",
