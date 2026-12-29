@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-29T01:22:45.158185Z",
- "count": 60,
+ "maj": "2026-12-29T14:16:24.504219Z",
+ "count": 61,
  "opportunites": [
   {
    "id": "OPE-2611-A",
@@ -601,6 +601,16 @@
    "nb_lots": 1,
    "source_lots": "detail",
    "payload": "eyJyZWYiOiAiMjYtMTIwMzAyIiwgImFjaGV0ZXVyIjogIkJpw6h2cmUgSXPDqHJlIiwgIm9iamV0IjogIk1pc2UgZW4gcGxhY2UgZXQgZm91cm5pdHVyZSBkZSBjaMOocXVlcyBjYWRlYXV4IGxvY2F1eCBldCBwZXJzb25uYWxpc8OpcyA6IHNvbHV0aW9uIGNsw6kgZW4gbWFpbiIsICJkYXRlbGltaXRlIjogIjIwMjctMDEtMTMiLCAibG90cyI6IFt7ImxvdCI6IDEsICJkZXNpZ25hdGlvbiI6ICJNaXNlIGVuIHBsYWNlIGV0IGZvdXJuaXR1cmUgZGUgY2jDqHF1ZXMgY2FkZWF1eCBsb2NhdXggZXQgcGVyc29ubmFsaXPDqXMgOiBzb2x1dGlvbiBjbMOpIGVuIG0iLCAiZm9ybWF0IjogIkE0IiwgImdyYW1tYWdlIjogMTM1LCAicGFnZXMiOiAxLCAicXVhbnRpdGUiOiAxMDAwfV19"
+  },
+  {
+   "id": "OPE-2612-I",
+   "label": "Consultation - supports de communication",
+   "categorie": "Communication",
+   "region": "France",
+   "echeance": "2027-01-13",
+   "nb_lots": 1,
+   "source_lots": "generique",
+   "payload": "eyJyZWYiOiAiMjYtMTIwMjYwIiwgImFjaGV0ZXVyIjogIkNvbW11bmUgZGUgU2FpbnQgR2lsbGVzIiwgIm9iamV0IjogIkRpc3RyaWJ1dGlvbiBldCBtaXNlIHNvdXMgcGxpIGR1IGpvdXJuYWwgbXVuaWNpcGFsIGV0IGF1dHJlcyBzdXBwb3J0cyBkZSBjb21tdW5pY2F0aW9uIHBvdXIgbGEgVmlsbGUgZGUgU2FpbnQtR2lsbGVzIiwgImRhdGVsaW1pdGUiOiAiMjAyNy0wMS0xMyIsICJsb3RzIjogW3sibG90IjogMSwgImRlc2lnbmF0aW9uIjogIkRpc3RyaWJ1dGlvbiBldCBtaXNlIHNvdXMgcGxpIGR1IGpvdXJuYWwgbXVuaWNpcGFsIGV0IGF1dHJlcyBzdXBwb3J0cyBkZSBjb21tdW5pY2F0aW9uIHBvdSIsICJmb3JtYXQiOiAiQTQiLCAiZ3JhbW1hZ2UiOiAxMzUsICJwYWdlcyI6IDEsICJxdWFudGl0ZSI6IDEwMDB9XX0"
   }
  ]
 }
